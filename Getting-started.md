@@ -1,0 +1,2 @@
+- Clone this repo `git@github.com:DiamondLightSource/mx_bluesky.git`
+- To install a `dev` environment run `./dls_dev_setup.sh`. Note that this will also clone and install a local version of `dodal`, as the mx_bluesky` package makes use of the devices intantiated there.
