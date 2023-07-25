@@ -26,3 +26,8 @@ A new visit directory might need to be set before every user or commissioning be
 ```
 
 ### Starting the EDM screens 
+
+A couple of entry points have been set up so that:
+
+ - `run_fixed_target` starts the edm screens for a fixed target collection
+ - `run_extruder` starts the edm screens for a serial jet collection
