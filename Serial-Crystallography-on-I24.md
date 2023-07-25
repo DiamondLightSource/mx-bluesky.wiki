@@ -1,6 +1,20 @@
 ### Setting up the environment
 
+To set up an enviroment to run the serial crystallography collection scripts, please follow the instructions [here](https://github.com/DiamondLightSource/mx_bluesky/wiki/Getting-started). 
+Once this is done, the environment can be started by running:
+
+```
+cd /path/to/mx_bluesky
+source .venv/bin/activate
+```
+
+On beamline I24, the package will be saved in `/dls_sw/i24/software/bluesky`.
+
+
 ### Deploying a local version of the EDM screens
+
+Every time a change is made to the template EDM screens saved in the repo, a new set should be deployed to the beamline ot to the `dev` environment to get the update. 
+The `deploy/deploy_edm_for_ssx.sh` will create a local copy of the all EDM screens - both for a fixed target and for a serial jet collection - in a `./edm_serial/` directory with all the shell commands pointing to the correct scripts/edm locations.
 
 ### Setting the current visit directory
 
