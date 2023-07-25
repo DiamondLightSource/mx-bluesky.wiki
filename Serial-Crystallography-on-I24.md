@@ -16,6 +16,13 @@ On beamline I24, the package will be saved in `/dls_sw/i24/software/bluesky`.
 Every time a change is made to the template EDM screens saved in the repo, a new set should be deployed to the beamline ot to the `dev` environment to get the update. 
 The `deploy/deploy_edm_for_ssx.sh` will create a local copy of the all EDM screens - both for a fixed target and for a serial jet collection - in a `./edm_serial/` directory with all the shell commands pointing to the correct scripts/edm locations.
 
+
 ### Setting the current visit directory
+
+A new visit directory might need to be set before every user or commissioning beamtime. This can be done by a member of the beamline staff by running the command:
+
+```
+./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh /path/to/visit/directory/
+```
 
 ### Starting the EDM screens 
