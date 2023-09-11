@@ -19,10 +19,10 @@ The `deploy/deploy_edm_for_ssx.sh` will create a local copy of the all EDM scree
 
 ### Setting the current visit directory
 
-A new visit directory might need to be set before every user or commissioning beamtime. This can be done by a member of the beamline staff by running the command:
+A new visit directory might need to be set before every user or commissioning beamtime. This can be done by a member of the beamline staff by modifying the file `/dls_sw/i24/etc/ssx_current_visit.txt` to point to the current visit and then running the command:
 
 ```
-./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh /path/to/visit/directory/
+./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh
 ```
 
 ### Starting the EDM screens 
