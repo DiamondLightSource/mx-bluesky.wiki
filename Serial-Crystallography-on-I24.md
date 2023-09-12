@@ -1,4 +1,5 @@
-## Set up
+## General set up
+
 ### Setting up the environment
 
 To set up an enviroment to run the serial crystallography collection scripts, please follow the instructions [here](https://github.com/DiamondLightSource/mx_bluesky/wiki/Getting-started). 
