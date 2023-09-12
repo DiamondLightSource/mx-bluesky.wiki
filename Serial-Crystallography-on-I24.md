@@ -1,3 +1,4 @@
+## Set up
 ### Setting up the environment
 
 To set up an enviroment to run the serial crystallography collection scripts, please follow the instructions [here](https://github.com/DiamondLightSource/mx_bluesky/wiki/Getting-started). 
@@ -25,9 +26,28 @@ A new visit directory might need to be set before every user or commissioning be
 ./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh
 ```
 
+## Running a collection
+
 ### Starting the EDM screens 
 
 A couple of entry points have been set up so that:
 
  - `run_fixed_target` starts the edm screens for a fixed target collection
  - `run_extruder` starts the edm screens for a serial jet collection
+
+### Extruder
+TBD
+
+### Fixed-Target
+
+I - Make coordinate system
+TBD
+
+II - Set experiment parameters
+TBD
+
+III - Select chip and map type
+TBD
+
+IV - Run a collection
+TBD
