@@ -41,7 +41,12 @@ TBD
 ### Fixed-Target
 
 I - Make coordinate system
-TBD
+Generally the first thing to do before running a chip collection is to set up the coordinate system.
+1. From the main edm screen open the `viewer` and `moveonclick`
+2. Find the first fiducial in the top left corner, centre it and press `set fiducial 0`
+3. Move to Fiducial 1 and 2 and repeat the process
+4. Once all fiducials have been set, press `make coordianates system`. If all worked correctly it will find the first window in the first block
+5. Run `block check` to check that all blocks are correctly aligned.
 
 II - Set experiment parameters
 TBD
