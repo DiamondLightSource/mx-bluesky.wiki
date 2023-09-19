@@ -66,11 +66,18 @@ Generally the first thing to do before running a chip collection is to set up th
 4. Once all fiducials have been set, press `make coordianates system`. If all worked correctly it will find the first window in the first block.
 5. Run `block check` to check that all blocks are correctly aligned.
 
-II - Set experiment parameters
+II - Select experiment parameters
+In the edm screen fill the fields in `Chip and Data Collation Setup` with information such as sub-directory, filename, exposure time and detector distance. 
+
+IIa - Select chip and map type
 TBD
 
-III - Select chip and map type
+IIb - Select pump probe 
 TBD
+
+III - Save the parameters
+Before running a collection all parameters have to be saved using the `Set parameters` button. This step cannot be skipped!
+The parameters set in the previous step need to be saved so that they can be applied to the collection.
 
 IV - Run a collection
-TBD
+Once all parameters have been set, simply press `Start` to run the collection. A stream log will show in the terminal indicating what is going on.
