@@ -77,6 +77,11 @@ TBD
 IIb - Select pump probe 
 
 TBD
+Open `Pump Probe` screen from main edm.
+set exp time 
+set laser dwell and delay
+calculate
+sekect pp mode
 
 III - Save the parameters
 
