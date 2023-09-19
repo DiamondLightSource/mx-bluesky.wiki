@@ -77,7 +77,8 @@ TBD
 IIb - Select pump probe 
 
 TBD
-Open `Pump Probe` screen from main edm.
+Open `Pump Probe` screen from main edm. The box will appear by selecting one of the settings from the drop down menu.
+Once opened, set the laser dwell and delay times and press calculate to see 
 set exp time 
 set laser dwell and delay
 calculate
@@ -90,4 +91,5 @@ The parameters set in the previous step need to be saved so that they can be app
 
 IV - Run a collection
 
-Once all parameters have been set, simply press `Start` to run the collection. A stream log will show in the terminal indicating what is going on.
+Once all parameters have been set, press `Start` to run the collection. 
+A stream log will show what is going on in the terminal.
