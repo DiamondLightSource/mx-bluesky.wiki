@@ -31,6 +31,13 @@ A new visit directory might need to be set before every user or commissioning be
 ./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh
 ```
 
+Note that the default experiment type for the script setting the directory will be `fixed-target`. In case of an extruder collection, to set the correct visit PV the experiment type should be modified from the command line.
+
+```
+./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh extruder
+```
+
+
 ## Running a collection
 
 ### Starting the EDM screens 
@@ -40,17 +47,23 @@ A couple of entry points have been set up so that:
  - `run_fixed_target` starts the edm screens for a fixed target collection
  - `run_extruder` starts the edm screens for a serial jet collection
 
+### Detector choice
+
+The detector currently in use is automatically set by reading the position of the detector stage in the y direction.
+Detectors available for ssx: Pilatus 6M or Eiger CdTe 9M.
+
 ### Extruder
 TBD
 
 ### Fixed-Target
 
 I - Make coordinate system
+
 Generally the first thing to do before running a chip collection is to set up the coordinate system.
-1. From the main edm screen open the `viewer` and `moveonclick`
-2. Find the first fiducial in the top left corner, centre it and press `set fiducial 0`
-3. Move to Fiducial 1 and 2 and repeat the process
-4. Once all fiducials have been set, press `make coordianates system`. If all worked correctly it will find the first window in the first block
+1. From the main edm screen open the `viewer` and `moveonclick`.
+2. Find the first fiducial in the top left corner, centre it and press `set fiducial 0`.
+3. Move to Fiducial 1 and 2 and repeat the process.
+4. Once all fiducials have been set, press `make coordianates system`. If all worked correctly it will find the first window in the first block.
 5. Run `block check` to check that all blocks are correctly aligned.
 
 II - Set experiment parameters
