@@ -76,13 +76,12 @@ TBD
 
 IIb - Select pump probe 
 
-TBD
-Open `Pump Probe` screen from main edm. The box will appear by selecting one of the settings from the drop down menu.
-Once opened, set the laser dwell and delay times and press calculate to see 
-set exp time 
-set laser dwell and delay
-calculate
-sekect pp mode
+After setting the exposure time, open `Pump Probe` screen from main edm. The box will appear by selecting one of the settings from the drop down menu.
+
+ - `Short1` and `Short2`: once opened set the laser dwell and delay times. 
+ - `Repeat#`: Set laser dwell and press calculate to get the delay times for eicah repeat mode.
+
+TBD: get explanation from confluence
 
 III - Save the parameters
 
