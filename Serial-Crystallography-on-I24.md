@@ -70,11 +70,11 @@ II - Select experiment parameters
 
 In the edm screen fill the fields in `Chip and Data Collation Setup` with information such as sub-directory, filename, exposure time and detector distance. 
 
-IIa - Select chip and map type
 
+  * Select chip and map type
 TBD
-
-IIb - Select pump probe 
+  
+  * Select pump probe 
 
 After setting the exposure time, open `Pump Probe` screen from main edm. The box will appear by selecting one of the settings from the drop down menu.
 
