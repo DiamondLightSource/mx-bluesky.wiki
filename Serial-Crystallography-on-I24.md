@@ -68,13 +68,14 @@ Generally the first thing to do before running a chip collection is to set up th
 
 II - Select experiment parameters
 
-In the edm screen fill the fields in `Chip and Data Collation Setup` with information such as sub-directory, filename, exposure time and detector distance. 
+1. In the edm screen fill the fields in `Chip and Data Collation Setup` with information such as sub-directory, filename, exposure time and detector distance. 
 
 
-  * Select chip and map type
+2. Select chip and map type
+
 TBD
   
-  * Select pump probe 
+3. Select pump probe 
 
 After setting the exposure time, open `Pump Probe` screen from main edm. The box will appear by selecting one of the settings from the drop down menu.
 
