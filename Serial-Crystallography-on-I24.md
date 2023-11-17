@@ -49,7 +49,9 @@ A couple of entry points have been set up so that:
 
 ### Detector choice
 
-The detector currently in use is automatically set by reading the position of the detector stage in the y direction.
+The detector currently in use is identified by reading the position of the detector stage in the y direction.
+A different detector can be chose by opening the `Detector` tab in the main edm screen, selecting the detector name from the list and clicking the `Move Stage` button, which will move the detector stage to the correct height and update the relative PVs. 
+
 Detectors available for ssx: Pilatus 6M or Eiger CdTe 9M.
 
 ### Extruder
