@@ -12,7 +12,6 @@ Work Ongoing | Rough Timeline
 | Use a plan to find the fiducials | 1st Dec. 23 |
 | Start using Ophyd devices for the set up tasks - eg. zebra | 15th Dec. 23 |
 | Create an Ophyd device for the Pilatus detector and use it, along with the Eiger device, to collect data | Jan. 24 |
-| Collection set up tasks using bluesky | Jan. 24 |
 | Extruder collections using bluesky | Feb. 24 |
 | Chip collections using bluesky | 2024 |
 | Document how to set up the current visit, deploy the edm screens and run a simple collection | Ongoing |
