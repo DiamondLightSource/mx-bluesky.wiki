@@ -55,7 +55,23 @@ A different detector can be chose by opening the `Detector` tab in the main edm 
 Detectors available for ssx: Pilatus 6M or Eiger CdTe 9M.
 
 ### Extruder
+
+I - **Align Jet**
+
 TBD
+
+II - **Set experiment parameters**
+
+1. Data collection set up
+
+2. Pump Probe
+
+TBD
+
+IV -  **Run collection**
+
+TBD
+
 
 ### Fixed-Target
 
