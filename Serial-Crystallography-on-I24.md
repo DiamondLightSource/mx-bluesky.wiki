@@ -68,7 +68,7 @@ II - **Set experiment parameters**
 
 TBD
 
-IV -  **Run collection**
+III -  **Run collection**
 
 TBD
 
