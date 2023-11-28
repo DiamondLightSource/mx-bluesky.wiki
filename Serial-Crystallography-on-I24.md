@@ -78,6 +78,10 @@ TBD
 I - **Make coordinate system**
 
 Generally the first thing to do before running a chip collection is to set up the coordinate system.
+
+Before this step remember to reset the scale and skew factors as well as the motor directions as needed.
+Current values are saved in `src/mx_bluesky/I24/serial/parameters/fixed_target` in the `cs_maker.json` and `motor_direction.txt` files.
+
 1. From the main edm screen open the `viewer` and `moveonclick`.
 2. Find the first fiducial in the top left corner, centre it and press `set fiducial 0`.
 3. Move to Fiducial 1 and 2 and repeat the process.
