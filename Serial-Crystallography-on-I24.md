@@ -104,7 +104,7 @@ After setting the exposure time, open `Pump Probe` screen from main edm. The box
  - `Short1` and `Short2`: once opened set the laser dwell and delay times. 
  - `Repeat#`: Set laser dwell and press calculate to get the delay times for eicah repeat mode.
 
-TBD: get explanation from confluence
+For more details on the pump probe settings see [Dynamics and fixed targets](https://confluence.diamond.ac.uk/display/MXTech/Dynamics+and+fixed+targets)
 
 III - **Save the parameters**
 
