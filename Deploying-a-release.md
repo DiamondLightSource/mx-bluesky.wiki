@@ -12,5 +12,5 @@ If you want to test the script you can run:
 and a released version will be put in `/your-path/mxbluesky_release_test`.
 
 
-Note. When deploying on I24, the edm screens for serial crystallography will be deployed automatically along with the mx_bluesky release. 
+**Note.** When deploying on I24, the edm screens for serial crystallography will be deployed automatically along with the mx_bluesky release. 
 When running a `dev` deployment instead, [this script](https://github.com/DiamondLightSource/mx_bluesky/wiki/Serial-Crystallography-on-I24#deploying-a-local-version-of-the-edm-screens) will also need to be run to get the latest version of the screens.
