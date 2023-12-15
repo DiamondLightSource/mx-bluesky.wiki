@@ -86,7 +86,8 @@ Current values are saved in `src/mx_bluesky/I24/serial/parameters/fixed_target` 
 2. Find the first fiducial in the top left corner, centre it and press `set fiducial 0`.
 3. Move to Fiducial 1 and 2 and repeat the process.
 4. Once all fiducials have been set, press `make coordianates system`. If all worked correctly it will find the first window in the first block.
-5. Run `block check` to check that all blocks are correctly aligned.
+5. Run `block check` to check that all blocks are correctly aligned. WARNING: `block check` is not available for a custom chip. 
+
 
 II - **Select experiment parameters**
 
@@ -95,21 +96,36 @@ II - **Select experiment parameters**
 
 2. Select chip and map type
 
-TBD
+Select the `Chip Type` from the drop-down menu on the edm screen, and if using a non-custom chip also select `Map Type`.
+
+ - For a full-chip collection on an Oxford-type chip, `Map Type` should simply be set to `None`. 
+ - For a Custom Chip, click on the `Custom Chip` button, which will bring up the relative edm. Here, the steps are the following:
+     1. Clear Coordinate System. This will reset the coordinates.
+     2. Fill in the fields for number of windows and step size in x/y direction.
+     3. Press `Set current position as start`.
+     4. Once finished, close and return to main screen.
+ - For collecting only on specific windows on an Oxford chip:
+     1. Set the `Mapping Type` to `Lite`. This will make the Lite launchers button visible.
+     2. On the launcher, select the blocks to collect - either manually or using a preset set.
+     3. Run `Save Screen Map`. This will create a `currentchip.map` file which will be copied to the data directory at collection time.
+     4. Run `Upload Parameters`.
+     5. Once finished, close and return to main screen.
   
 3. Select pump probe 
 
 After setting the exposure time, open `Pump Probe` screen from main edm. The box will appear by selecting one of the settings from the drop down menu.
 
  - `Short1` and `Short2`: once opened set the laser dwell and delay times. 
- - `Repeat#`: Set laser dwell and press calculate to get the delay times for eicah repeat mode.
+ - `Repeat#`: Set laser dwell and press calculate to get the delay times for each repeat mode.
 
 For more details on the pump probe settings see [Dynamics and fixed targets](https://confluence.diamond.ac.uk/display/MXTech/Dynamics+and+fixed+targets)
 
 III - **Save the parameters**
 
-Before running a collection all parameters have to be saved using the `Set parameters` button. This step cannot be skipped!
-The parameters set in the previous step need to be saved so that they can be applied to the collection.
+**This step cannot be skipped!**
+
+Once all of the previous steps have been completed - and before running a collection - all parameters have to be saved using the `Set parameters` button so that they can be applied to the collection.
+A copy parameter file will be saved along with the chip map (if applicable) in the data directory at collection time.
 
 IV - **Run a collection**
 
