@@ -17,6 +17,6 @@ Make sure that dodal has an up-to-date release. If not, create one (see [here](h
 
 Releases should obviously be versioned higher than the previous latest release. Otherwise you should follow this guide:
 
-* Major - Changes that will break compatibility between GDA and Hyperion, large code rewrites
+* Major - Changes that will break compatibility old functionality, large code rewrites
 * Minor - New features
 * Patch - Bug fixes
