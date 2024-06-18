@@ -47,12 +47,14 @@ A couple of entry points have been set up so that:
  - `run_fixed_target` starts the edm screens for a fixed target collection
  - `run_extruder` starts the edm screens for a serial jet collection
 
+Before opening the experiment specific edm, each of these entry points will start a `BlueAPI` server.
+
 ### Detector choice
 
 The detector currently in use is identified by reading the position of the detector stage in the y direction.
 A different detector can be chose by opening the `Detector` tab in the main edm screen, selecting the detector name from the list and clicking the `Move Stage` button, which will move the detector stage to the correct height and update the relative PVs. 
 
-Detectors available for ssx: Pilatus 6M or Eiger CdTe 9M.
+Detectors available for serial: Pilatus 6M or Eiger CdTe 9M.
 
 ### Extruder
 
@@ -117,6 +119,7 @@ After setting the exposure time, open `Pump Probe` screen from main edm. The box
 
  - `Short1` and `Short2`: once opened set the laser dwell and delay times. 
  - `Repeat#`: Set laser dwell and press calculate to get the delay times for each repeat mode.
+ - `Medium1`: open and close fast shutter between exposures, long delays between each one.
 
 For more details on the pump probe settings see [Dynamics and fixed targets](https://confluence.diamond.ac.uk/display/MXTech/Dynamics+and+fixed+targets)
 
