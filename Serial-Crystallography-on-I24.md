@@ -67,10 +67,11 @@ Open the viewer and switch on the backlight to visualise the jet stream. You can
 II - **Set experiment parameters**
 
 1. Data collection set up
-
-2. Pump Probe
-
 TBD
+2. Pump Probe
+TBD
+**WARNING** This setting required an hardware change, as there are only 4 outputs on the zebra and they are all in use. When using the Eiger the Pilatus trigger cable should be used to trigger the light source. When using the pilatus the eiger trigger cable should be used.
+
 
 III -  **Run collection**
 
