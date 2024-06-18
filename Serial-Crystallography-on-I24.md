@@ -5,7 +5,7 @@
 To set up an enviroment to run the serial crystallography collection scripts, please follow the instructions [here](https://github.com/DiamondLightSource/mx_bluesky/wiki/Getting-started). 
 Once this is done, the environment can be started by running:
 
-```
+```bash
 cd /path/to/mx_bluesky
 source .venv/bin/activate
 ```
@@ -18,7 +18,7 @@ On beamline I24, the package will be saved in `/dls_sw/i24/software/bluesky`.
 Every time a change is made to the template EDM screens saved in the repo, a new set should be deployed to the beamline ot to the `dev` environment to get the update. 
 The `deploy_edm_for_ssx.sh` will create a local copy of the all EDM screens - both for a fixed target and for a serial jet collection - in a `edm_serial/` directory with all the shell commands pointing to the correct scripts/edm locations.
 
-```
+```bash
 ./path/to/mx_bluesky/deploy/deploy_edm_for_ssx.sh
 ```
 
@@ -27,13 +27,13 @@ The `deploy_edm_for_ssx.sh` will create a local copy of the all EDM screens - bo
 
 A new visit directory might need to be set before every user or commissioning beamtime. This can be done by a member of the beamline staff by modifying the file `/dls_sw/i24/etc/ssx_current_visit.txt` to point to the current visit and then running the command:
 
-```
+```bash
 ./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh
 ```
 
 Note that the default experiment type for the script setting the directory will be `fixed-target`. In case of an extruder collection, to set the correct visit PV the experiment type should be modified from the command line.
 
-```
+```bash
 ./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh extruder
 ```
 
@@ -144,3 +144,48 @@ IV - **Run a collection**
 
 Once all parameters have been set, press `Start` to run the collection. 
 A stream log will show what is going on in the terminal.
+
+
+
+***
+
+
+## Stage motor moves using the PMAC device
+
+### Notes on PMAC coordinate system and motors
+
+In a PMAC, motors that should move in a coordinated fashion ware put into the same coordinate system that can run a motion program. Motors that should move independently of each other should go into a separate coordinate system.
+A coordinate system is established by assigning axes to motors. The axes allocations defined for the chip stages set up are: 
+
+    #1->X
+    #2->Y
+    #3->Z
+
+When an X-axis move is executed, the #1 motor will make the move. 
+
+### Use in code
+
+When running chip collections, the stage motors are moved via the [PMAC device](https://github.com/DiamondLightSource/dodal/blob/main/src/dodal/devices/i24/pmac.py) in a couple of different ways.
+
+1. In most cases, the {x,y,z} motors are moved by sending a command to the PMAC as a `PMAC_STRING`. 
+
+    * Using a JOG command `J:{const}`, to jog the motor a specified distance from the current position. For example, this will move motor Y by 10 motor steps:
+        ```python
+        yield from bps.abs_set(pmac.pmac_string, "#2J:10")
+        ```
+
+    * The `hmz` strings are homing commands which will reset the encoders counts to 0 for the axis. All three motors are homed by sending the string: `#1hmz#2hmz#3hmz`. In the plans this is done by triggering the home move:
+         ```python
+         yield from bps.trigger(pmac.home)
+         ```
+
+    * Another pmac_string that can start a move has the format `!x..y..`. This is a command designed to blend any ongoing move into a new position. A common one through the serial collection code is `!x0y0z0`, which will start a move to 0 for all motors.
+        ```python
+        yield from bps.trigger(pmac.to_xyz_zero)
+        ```
+
+2. The stage motors can also be moved directly through the existing PVs `ME14E-MO-CHIP-01:{X,Y,Z}`, for example:
+
+    ```python
+    yield from bps.mv(pmac.x, 0, pmac.y, 1)
+    ``` 
