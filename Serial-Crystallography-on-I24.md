@@ -56,11 +56,13 @@ A different detector can be chose by opening the `Detector` tab in the main edm 
 
 Detectors available for serial: Pilatus 6M or Eiger CdTe 9M.
 
-### Extruder
+### Extruder (Serial Jet)
+
+On startup, once both the visit and the detector have been set up, **always** press the `initialise on start` button, which will autofill the general purpose PVs for an extruder collection with sensible default values, as well as the chosen visit directory and detector. Ensure that the visit shown on the edm screen is correct. 
 
 I - **Align Jet**
 
-TBD
+Open the viewer and switch on the backlight to visualise the jet stream. You can use the positioners in the `Align Jet` panel on the edm screen to move the orizontal goniometer table and align the jet.
 
 II - **Set experiment parameters**
 
@@ -72,10 +74,11 @@ TBD
 
 III -  **Run collection**
 
-TBD
+Once all parameters have been set, press `Start` to run the collection. 
+A stream log will show what is going on in the terminal.
 
 
-### Fixed-Target
+### Fixed-Target (Serial Fixed)
 
 I - **Make coordinate system**
 
