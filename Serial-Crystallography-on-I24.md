@@ -68,13 +68,13 @@ II - **Set experiment parameters**
 
 1. Data collection set up
 
-TBD
+In the edm screen fill the fields in `Data Collation Setup` with information such as sub-directory, filename, number of images, exposure time and detector distance.
+It is recommended to not collect all data into a single sub-directory but split into multiple smaller collections. 
 
 2. Pump Probe
 
-TBD
-
-**WARNING** This setting required an hardware change, as there are only 4 outputs on the zebra and they are all in use. When using the Eiger the Pilatus trigger cable should be used to trigger the light source. When using the pilatus the eiger trigger cable should be used.
+For a pump-probe experiment, select `True` on the dropdown menu in `Data Collection Setup` and then set the laser dwell and delay times in the `Pump Probe` panel.
+**WARNING** This setting requires an hardware change, as there are only 4 outputs on the zebra and they are all in use. When using the Eiger the Pilatus trigger cable should be used to trigger the light source. When using the pilatus the eiger trigger cable should be used.
 
 
 III -  **Run collection**
