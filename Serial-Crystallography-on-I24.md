@@ -67,9 +67,13 @@ Open the viewer and switch on the backlight to visualise the jet stream. You can
 II - **Set experiment parameters**
 
 1. Data collection set up
+
 TBD
+
 2. Pump Probe
+
 TBD
+
 **WARNING** This setting required an hardware change, as there are only 4 outputs on the zebra and they are all in use. When using the Eiger the Pilatus trigger cable should be used to trigger the light source. When using the pilatus the eiger trigger cable should be used.
 
 
@@ -124,6 +128,8 @@ After setting the exposure time, open `Pump Probe` screen from main edm. The box
  - `Short1` and `Short2`: once opened set the laser dwell and delay times. 
  - `Repeat#`: Set laser dwell and press calculate to get the delay times for each repeat mode.
  - `Medium1`: open and close fast shutter between exposures, long delays between each one.
+
+Select the most appropriate pump probe setting for your collection and set the laser dwell and delay times accordingly.
 
 For more details on the pump probe settings see [Dynamics and fixed targets](https://confluence.diamond.ac.uk/display/MXTech/Dynamics+and+fixed+targets)
 
