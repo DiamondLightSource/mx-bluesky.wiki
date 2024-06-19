@@ -47,7 +47,7 @@ A couple of entry points have been set up so that:
  - `run_fixed_target` starts the edm screens for a fixed target collection
  - `run_extruder` starts the edm screens for a serial jet collection
 
-Before opening the experiment specific edm, each of these entry points will start a `BlueAPI` server.
+Before opening the experiment specific edm, each of these entry points will start a `BlueAPI` server. The configuration used by `BlueAPI` is saved in `src/mx_bluesky/I24/serial/blueapi_config.yaml`.
 
 ### Detector choice
 
