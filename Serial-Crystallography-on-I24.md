@@ -108,7 +108,13 @@ II - **Select experiment parameters**
 
 2. Select chip and map type
 
-Select the `Chip Type` from the drop-down menu on the edm screen, and if using a non-custom chip also select `Map Type`.
+Select the `Chip Type` from the drop-down menu on the edm screen. Currently available chips:
+    0. Oxford
+    1. Oxford Inner
+    2. Custom
+    3. Minichip
+
+When using a non-custom chip `Map Type` should always be selected, for other chips it's only necessary when wanting to collect only on selected blocks.
 
  - For a full-chip collection on an Oxford-type chip, `Map Type` should simply be set to `None`. 
  - For a Custom Chip, click on the `Custom Chip` button, which will bring up the relative edm. Here, the steps are the following:
@@ -194,4 +200,4 @@ When running chip collections, the stage motors are moved via the [PMAC device](
 
 ### Notes on the coordinate system for a fixed-target collection
 
-TBD 
+I. Oxford-type chips (Oxford, Oxford-Inner, Minichip)
