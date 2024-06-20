@@ -200,4 +200,10 @@ When running chip collections, the stage motors are moved via the [PMAC device](
 
 ### Notes on the coordinate system for a fixed-target collection
 
-I. Oxford-type chips (Oxford, Oxford-Inner, Minichip)
+#### CS_MAKER: Oxford-type chips (Oxford, Oxford-Inner, Minichip)
+
+TBD
+
+#### CS_RESET: Custom chips
+
+TBD
