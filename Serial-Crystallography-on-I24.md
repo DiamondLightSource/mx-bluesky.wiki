@@ -206,4 +206,11 @@ TBD
 
 #### CS_RESET: Custom chips
 
-TBD
+When using a Custom chip, open the `Custom chip` edm and before doing anything else click the `Clear coordinate system` button. This will ensure that any pre-existing coordinate system from pre-vious chip experiments is wiped and reset. 
+
+This operation is done by the `cs_reset` plan, which sends instructions to the PMAC device to assign coordinates to each motor via the following pmac_strings:
+```
+"#1->10000X+0Y+0Z"
+"#2->+0X-10000Y+0Z"
+"#3->0X+0Y-10000Z"
+```
