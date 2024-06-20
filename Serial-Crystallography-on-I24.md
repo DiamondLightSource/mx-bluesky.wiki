@@ -37,6 +37,8 @@ Note that the default experiment type for the script setting the directory will 
 ./path/to/mx_bluesky/src/mx_bluesky/I24/serial/set_visit_directory.sh extruder
 ```
 
+***
+
 
 ## Running a collection
 
@@ -189,3 +191,7 @@ When running chip collections, the stage motors are moved via the [PMAC device](
     ```python
     yield from bps.mv(pmac.x, 0, pmac.y, 1)
     ``` 
+
+### Notes on the coordinate system for a fixed-target collection
+
+TBD 
