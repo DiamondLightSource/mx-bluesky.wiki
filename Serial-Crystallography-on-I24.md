@@ -170,7 +170,7 @@ A coordinate system is established by assigning axes to motors. The axes allocat
     #3->Z
 
 When an X-axis move is executed, the #1 motor will make the move. 
-
+https://github.com/DiamondLightSource/mx_bluesky/wiki/Serial-Crystallography-on-I24#cs_reset-custom-chips
 ### Use in code
 
 When running chip collections, the stage motors are moved via the [PMAC device](https://github.com/DiamondLightSource/dodal/blob/main/src/dodal/devices/i24/pmac.py) in a couple of different ways.
@@ -195,14 +195,39 @@ When running chip collections, the stage motors are moved via the [PMAC device](
 2. The stage motors can also be moved directly through the existing PVs `ME14E-MO-CHIP-01:{X,Y,Z}`, for example:
 
     ```python
-    yield from bps.mv(pmac.x, 0, pmac.y, 1)
+    yield from bps.mv(pmac.x, 0, pmac.y, 1)https://github.com/DiamondLightSource/mx_bluesky/wiki/Serial-Crystallography-on-I24#cs_reset-custom-chips
     ``` 
 
 ### Notes on the coordinate system for a fixed-target collection
 
 #### CS_MAKER: Oxford-type chips (Oxford, Oxford-Inner, Minichip)
 
-TBD
+Generally, the first step before a chip collection is to create the coordinate system. This is done by first selecting the 3 fiducials on the and then clicking the `Make co-ordinate system` button. This button runs the `cs_maker` plan, which computes the correct pmac_strings to assign axes values to each motors. 
+
+<u>Theory for this computation</u>
+
+    Rx: rotation about X-axis, pitch
+    Ry: rotation about Y-axis, yaw
+    Rz: rotation about Z-axis, roll
+    The order of rotation is Roll->Yaw->Pitch (Rx*Ry*Rz)
+    Rx           Ry          Rz
+    |1  0   0| | Cy  0 Sy| |Cz -Sz 0|   | CyCz        -CxSz         Sy  |
+    |0 Cx -Sx|*|  0  1  0|*|Sz  Cz 0| = | SxSyCz+CxSz -SxSySz+CxCz -SxCy|
+    |0 Sx  Cx| |-Sy  0 Cy| | 0   0 1|   |-CxSyCz+SxSz  CxSySz+SxCz  CxCy|
+   
+    Skew:
+    Skew is the difference between the Sz1 and Sz2 after rotation is taken out.
+    This should be measured in situ prior to expriment, ie. measure by hand using
+    opposite and adjacent RBV after calibration of scale factors.
+
+
+The plan needs information stored in a few files:
+* The motor directions are stored in `src/mx_bluesky/I24/serial/parameters/fixed_target/cs/motor_directions.txt. The motor number multiplied by the motor direction should give the positive chip direction.
+* The scale values for x,y,z, the skew value and the sign of `Sx, Sy, Sz` are all stored in `src/mx_bluesky/I24/serial/parameters/fixed_target/cs/cs_maker.json`
+* The fiducials 1 and 2 positions are written to file when selecting the fiducials (Setting fiducial 0 instead sends a homing command directly to the `pmac_string` PV) 
+
+
+NOTE. The `motor_direction.txt` and `cs_maker.json` files should only be modified by staff when needed (usually when the stages have been off for awhile).
 
 #### CS_RESET: Custom chips
 
