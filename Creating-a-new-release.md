@@ -1,6 +1,6 @@
 ## Pre-release
 
-Make sure that dodal has an up-to-date release. If not, create one (see [here](https://github.com/DiamondLightSource/dodal/wiki/Creating-a-Release)).
+Make sure that dodal has an up-to-date release. If not, create one (see [here](https://diamondlightsource.github.io/dodal/main/developer/how-to/make-release.html)).
 
 
 ## Release
